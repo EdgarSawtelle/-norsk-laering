@@ -950,3 +950,41 @@ G51. Sammensatte ord: fuge-e og fuge-s (barne-, besøks-, taushets-)	Your note: 
 å uttrykke	express<br>uttrykker – uttrykte – har uttrykt<br><small>svak -te</small>	norsk verbliste svak-te lagt_til::2026-11-24
 å verne	protect, shield<br>verner – vernet – har vernet<br><small>svak -et</small>	norsk verbliste svak-et lagt_til::2026-11-24
 å vurdere	assess, consider<br>vurderer – vurderte – har vurdert<br><small>svak -te</small>	norsk verbliste svak-te lagt_til::2026-11-24
+ei/en utlysning	job posting, public announcement (= en annonse)<br><small>utlysninga/utlysningen – utlysninger – utlysningene</small><br><i>Jeg så en interessant utlysning.</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+å lyse ut	to advertise, announce (a job) (≈ legge ut)<br><small>lyser ut – lyste ut – har lyst ut</small><br><i>De lyser ut en stilling.</i>	norsk ord kap8 verb partikkelverb jobb lagt_til::2026-11-26
+en assistent	assistant<br><small>assistenten – assistenter – assistentene</small><br><i>De søkte en assistent.</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+en referanse	reference<br><small>referansen – referanser – referansene</small><br><i>Du trenger også noen referanser.</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+et vikariat	temporary position (covering for someone)<br><small>vikariatet – vikariater – vikariatene</small><br><i>Stillingen er et ettårig vikariat.</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+en søknad	application<br><small>søknaden – søknader – søknadene</small><br><i>Det kan du bruke i søknaden.</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+ei/en erfaring	experience (knowledge from doing)<br><small>erfaringa/erfaringen – erfaringer – erfaringene</small><br><i>Jeg har ikke erfaring fra barnehager.</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+ei/en arbeidserfaring	work experience<br><small>arbeidserfaringa/arbeidserfaringen – arbeidserfaringer – arbeidserfaringene</small>	norsk ord kap8 jobb lagt_til::2026-11-26
+ei/en ferdighet	skill (mostly en)<br><small>ferdigheten – ferdigheter – ferdighetene</small><br><i>gode ferdigheter i norsk</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+ei/en forlengelse	extension (mostly en)<br><small>forlengelsen – forlengelser – forlengelsene</small><br><i>mulighet for forlengelse</i>	norsk ord kap8 jobb lagt_til::2026-11-26
+å beherske	to master, have a command of<br><small>behersker – behersket – har behersket</small><br><i>behersker ett eller flere instrumenter</i>	norsk ord kap8 verb lagt_til::2026-11-26
+ettårig	one-year<br><small>ettårig – ettårige</small><br><i>et ettårig vikariat</i>	norsk ord kap8 adj lagt_til::2026-11-26
+arbeidsledig	unemployed<br><small>arbeidsledig – arbeidsledige</small><br><i>Du kan ikke gå arbeidsledig hele året.</i>	norsk ord kap8 adj jobb lagt_til::2026-11-26
+arbeidsløs	unemployed, jobless (-løs = -less)<br><small>arbeidsløst – arbeidsløse</small>	norsk ord kap8 adj jobb lagt_til::2026-11-26
+skolelei	tired of school<br><small>skoleleit – skoleleie</small><br><i>Han er skolelei.</i>	norsk ord kap8 adj skole lagt_til::2026-11-26
+engstelig	anxious, worried<br><small>engstelig – engstelige</small>	norsk ord kap8 adj følelser lagt_til::2026-11-26
+blakk	broke (no money), informal<br><small>blakt – blakke</small><br><i>Jeg er blakk.</i>	norsk ord adj økonomi uformell lagt_til::2026-11-26
+å lykkes	to succeed (lykkes i livet)<br><small>lykkes – lyktes – har lyktes</small><br><i>Han vil lykkes i livet.</i>	norsk ord verb s-verb lagt_til::2026-11-26
+i alle fall (= i hvert fall)	at least, in any case (see G52)<br><i>Du kan i alle fall ikke sitte på rommet ditt hele dagen.</i>	norsk uttrykk kap8 konnektor lagt_til::2026-11-26
+likevel (i motsetning til i alle fall)	still, anyway, after all = despite that (see G52)<br><i>Han er sliten, men han går likevel.</i>	norsk uttrykk konnektor lagt_til::2026-11-26
+å få seg en jobb / å finne seg en jobb	to get / find oneself a job<br><i>Nå må du få deg en jobb!</i>	norsk uttrykk kap8 refleksiv jobb lagt_til::2026-11-26
+å droppe ut (av skolen)	to drop out (of school)<br><i>Du har droppet ut av skolen.</i>	norsk uttrykk kap8 skole lagt_til::2026-11-26
+Det er lett for deg å si. / Det kan du si.	Easy for you to say. / You can say that.	norsk uttrykk kap8 hverdag lagt_til::2026-11-26
+Jobbene vokser ikke på trær.	Jobs don&#x27;t grow on trees.	norsk uttrykk kap8 jobb lagt_til::2026-11-26
+Hva med …? / Hva om vi …?	What about …? (+ noun) / What if we …? (+ clause)<br><i>Hva med deltidsjobben? · Hva om vi prøver?</i>	norsk uttrykk hverdag lagt_til::2026-11-26
+Stemmer det?	Is that right? (= Er det riktig?)	norsk uttrykk hverdag lagt_til::2026-11-26
+Er ikke det noe for deg?	Isn&#x27;t that something for you? (= Passer ikke det for deg?)	norsk uttrykk hverdag lagt_til::2026-11-26
+Der ser du.	There you go. / See?	norsk uttrykk hverdag lagt_til::2026-11-26
+å være glad i	to be fond of, love<br><i>glad i musikk · glad i å være ute</i>	norsk uttrykk kap8 følelser lagt_til::2026-11-26
+å være opptatt av	to care about, be keen on<br><i>Vi er opptatt av sang og musikk.</i>	norsk uttrykk kap8 lagt_til::2026-11-26
+Vi gleder oss til å høre fra deg.	We look forward to hearing from you.	norsk uttrykk kap8 høflighet jobb lagt_til::2026-11-26
+G52. i alle fall vs likevel	<b>i alle fall / i hvert fall</b> = at least, in any case: &quot;whatever else is true, THIS is true&quot;. It sets a minimum. <i>Jeg vet ikke alt, men jeg vet i alle fall dette.</i><br><b>likevel</b> = still, anyway, after all: &quot;DESPITE what was just said or expected&quot;. <i>Det regner, men vi går likevel.</i><br>Both can be translated &quot;anyway&quot;, but compare: <i>Jeg kommer i alle fall</i> (I&#x27;m coming for sure, whatever others do) / <i>Jeg kommer likevel</i> (I&#x27;m coming after all, despite a problem or an earlier no).<br><b>Negative:</b> <i>i alle fall ikke</i> is very common (<i>Du kan i alle fall ikke sitte på rommet hele dagen</i>), but i alle fall also works in positive sentences. <i>likevel</i> can be negated too: <i>Jeg kommer ikke likevel</i> (I&#x27;m not coming after all).<br>Word order: in the middle of the sentence i alle fall comes before ikke. First in the sentence → inversion: <i>I alle fall kan du ikke …</i> · <i>Likevel går vi.</i><br>Also: <b>ifall</b> = hvis (if, in case): <i>Ifall du har tid, …</i> · <b>i så fall</b> = in that case.	norsk grammatikk lagt_til::2026-11-26
+G53. Indirekte tale: pronomen og ordstilling	Pronouns follow the speaker: jeg → han/hun, vi → de, meg/oss → <b>seg</b>. <i>«Vi liker oss her.»</i> → <i>De sier at de liker seg her.</i><br>In at/om-clauses, ikke, ofte, aldri, endelig, bare come <b>before the verb</b>: <i>at han <b>ofte er</b> sliten</i> · <i>om han <b>bare vil</b> lage musikk.</i><br>Statement → <b>at</b>; yes/no question → <b>om</b>. The reported question has statement order and no question mark (after <i>De spør om …</i>).	norsk grammatikk lagt_til::2026-11-26
+G54. Preposisjonen sist i som-setninger	<i>Jeg har en bil. Jeg skal på ferie med bilen.</i> → <i>Jeg har en bil (som) jeg skal på ferie <b>med</b>.</i><br>The preposition stays at the end; never <s>med som</s>. som can be dropped when it isn&#x27;t the subject (G8).	norsk grammatikk lagt_til::2026-11-26
+å beherske	master<br>behersker – behersket – har behersket<br><small>svak -et</small>	norsk verbliste svak-et lagt_til::2026-11-26
+å droppe	drop<br>dropper – droppet – har droppet<br><small>svak -et</small>	norsk verbliste svak-et lagt_til::2026-11-26
+å lykkes	succeed<br>lykkes – lyktes – har lyktes<br><small>s-verb</small>	norsk verbliste s-verb lagt_til::2026-11-26
+å lyse ut	advertise (a job)<br>lyser ut – lyste ut – har lyst ut<br><small>svak -te</small>	norsk verbliste svak-te lagt_til::2026-11-26
