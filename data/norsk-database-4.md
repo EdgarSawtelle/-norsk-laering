@@ -206,7 +206,7 @@ Continuation of `norsk-database-3.md`, same section numbers (0–6) and table fo
 | å gjøre noen en tjeneste | to do someone a favour | Du må gjøre meg en tjeneste. | ark 12 | time 2026-12-10 |
 | å stole på / å lite på | to trust, rely on (*stole på* is the everyday one) | Jeg stoler på deg. | N 10/12 | time 2026-12-10 |
 | Nå er det alvor. | Now it's serious / for real. | Nå er det alvor, tenker han. | K8 s.120 | time 2026-12-10 |
-| å være opptatt av | to care about, be into (also: be busy with) | Jeg har vært opptatt av musikk siden jeg var liten. | N 10/12 · K8 s.120 | time 2026-12-10 |
+| å være opptatt av | to care about, be into (also: be busy with); ≈ interessert i, engasjert i | Jeg har vært opptatt av musikk siden jeg var liten. | N 10/12 · K8 s.120 | time 2026-12-10 |
 | å være interessert i | to be interested in | en person som er interessert i musikk | N 10/12 · K8 s.120 | time 2026-12-10 |
 | å være engasjert i / med | to be committed to, involved in / busy with | Hun er engasjert i saken. | N 10/12 | time 2026-12-10 |
 | siden / fra jeg var liten | since I was little | Jeg har spilt siden jeg var liten. | N 10/12 · K8 s.120 | time 2026-12-10 |
@@ -364,8 +364,8 @@ Revision of G8 and G16.
 - K8 ark (Skriv om deg selv): last sentence read as «jeg kan ofte *gjenvinne* projekter for jeg er en veldig god hukommelse»; if you wrote *gjennomføre* (carry out) instead, tell me. The circle around «er» with «rådene / råd» at the top of the utfylling page: read as a note on the plural of *et råd* (rådene / råd).
 - K8 ark: *veloppdragen* forms (veloppdratt – veloppdratte) and *tilbakeholden* (tilbakeholdent – tilbakeholdne) are from my own knowledge, not NAOB.
 - NAOB's entry for *fremstille seg* mainly lists the formal sense «to appear, show up (for an exam)»; the everyday sense in the book («to present/portray oneself») fits its sense «skildre, gjengi» (portray).
-- N 10/12: no page number visible, so the source is «N 10/12». The arrows opptatt av → interessert i → engasjert i/med: synonyms, or a scale where *engasjert* is strongest?
-- K8 s.120: the boxed margin note beside «du kan flere språk» is unreadable. What does it say?
+- N 10/12: no page number visible, so the source is «N 10/12». The arrows opptatt av → interessert i → engasjert i/med: confirmed as synonyms.
+- K8 s.120: the boxed margin note beside «du kan flere språk» is unreadable (you don't remember it either), so nothing was added.
 - K8 s.120: bottom note read as «passer = beskriver», margin note as «likner».
 - NAOB blocked *vende*; its forms, and most forms in the synonym list and pronunciation rows, are from my own knowledge.
 

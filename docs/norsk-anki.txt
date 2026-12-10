@@ -1237,7 +1237,7 @@ villig til å tilpasse seg	willing to adapt	norsk uttrykk kap8 egenskap lagt_til
 å gjøre noen en tjeneste	to do someone a favour<br><i>Du må gjøre meg en tjeneste.</i>	norsk uttrykk time lagt_til::2026-12-10
 å stole på / å lite på	to trust, rely on (<i>stole på</i> is the everyday one)<br><i>Jeg stoler på deg.</i>	norsk uttrykk time lagt_til::2026-12-10
 Nå er det alvor.	Now it&#x27;s serious / for real.<br><i>Nå er det alvor, tenker han.</i>	norsk uttrykk time lagt_til::2026-12-10
-å være opptatt av	to care about, be into (also: be busy with)<br><i>Jeg har vært opptatt av musikk siden jeg var liten.</i>	norsk uttrykk time lagt_til::2026-12-10
+å være opptatt av	to care about, be into (also: be busy with); ≈ interessert i, engasjert i<br><i>Jeg har vært opptatt av musikk siden jeg var liten.</i>	norsk uttrykk time lagt_til::2026-12-10
 å være interessert i	to be interested in<br><i>en person som er interessert i musikk</i>	norsk uttrykk time lagt_til::2026-12-10
 å være engasjert i / med	to be committed to, involved in / busy with<br><i>Hun er engasjert i saken.</i>	norsk uttrykk time lagt_til::2026-12-10
 siden / fra jeg var liten	since I was little<br><i>Jeg har spilt siden jeg var liten.</i>	norsk uttrykk time lagt_til::2026-12-10
